@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les Infusions Lunaires</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <h1>🌙 Les Infusions Lunaires</h1>
+  <div class="cart-icon" id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+  </div>
+</header>
+
+<main class="catalogue" id="catalogue"></main>
+
+<!-- MODAL PRODUIT -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+  </div>
+</div>
+
+<!-- PANIER -->
+<div class="cart-panel" id="cart-panel">
+  <h2>Votre panier</h2>
+
+  <div id="cart-items"></div>
+
+  <div class="total">
+    Total : <span id="cart-total">0</span> F CFA
+  </div>
+
+  <div class="checkout-form">
+    <input type="text" id="name" placeholder="Nom complet">
+    <input type="text" id="phone" placeholder="Téléphone">
+    <textarea id="address" placeholder="Adresse de livraison"></textarea>
+  </div>
+
+  <button class="btn-whatsapp pulse" id="checkout-btn">
+  Commander sur WhatsApp
+</button>
+</div>
+
+<footer>
+  <p>Contact : +221 77 000 00 00</p>
+  <p>&copy; 2026 Les Infusions Lunaires</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
